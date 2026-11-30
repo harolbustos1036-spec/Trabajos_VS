@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Coquito Amarillo: café, arequipe, bocadillo veleño, chocolate y más productos típicos de Antioquia, enviados a donde estés.">
+  <title>Coquito Amarillo · Sabores de Antioquia</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#principal">Saltar al contenido</a>
+
+  <div class="anuncio no-imprimir">
+    Envío gratis en pedidos desde <strong data-umbral-envio>$ 250.000</strong> · Pagos con tarjeta, PSE, Nequi y Daviplata
+  </div>
+
+  <header class="barra no-imprimir">
+    <div class="barra-in">
+      <a class="marca" href="#" aria-label="Coquito Amarillo, inicio">
+        <img src="img/logo.svg" alt="" width="44" height="44">
+        <span><strong>Coquito Amarillo</strong><small>Sabores de Antioquia</small></span>
+      </a>
+      <nav aria-label="Principal">
+        <a href="#catalogo-seccion">Productos</a>
+        <a href="#checkout">Comprar</a>
+        <a href="#historial-seccion">Mis compras</a>
+      </nav>
+      <a href="#pedido" class="boton-carrito" aria-label="Ver mi pedido">
+        Mi pedido <span id="contador" class="contador">0</span>
+      </a>
+    </div>
+  </header>
+
+  <section class="hero no-imprimir" aria-labelledby="t-hero">
+    <div class="hero-in">
+      <p class="sobre">Desde Medellín para el mundo</p>
+      <h1 id="t-hero">El sabor de Antioquia, directo a tu mesa</h1>
+      <p class="lead">
+        Café de altura, arequipe, bocadillo veleño, chocolate de mesa y más.
+        Productos típicos colombianos empacados en Medellín y enviados a donde estés.
+      </p>
+      <div class="hero-acciones">
+        <a class="boton claro" href="#catalogo-seccion">Ver productos</a>
+        <a class="boton fantasma" href="#checkout">Cómo comprar</a>
+      </div>
+    </div>
+  </section>
+
+  <ul class="confianza no-imprimir" aria-label="Beneficios">
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>
+      <span><strong>Envío gratis</strong> desde <span data-umbral-envio>$ 250.000</span></span>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+      <span><strong>Pago seguro</strong> Tus datos de tarjeta nunca se guardan</span>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+      <span><strong>Enviamos al mundo</strong> Cotización por distancia y clima</span>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg>
+      <span><strong>Tu moneda</strong> Pesos, dólares o euros al cambio del día</span>
+    </li>
+  </ul>
+
+  <div id="avisos" class="avisos no-imprimir" role="status" aria-live="polite"></div>
+
+  <main id="principal" class="contenedor">
+    <div class="columna">
+
+      <section id="catalogo-seccion" class="no-imprimir" aria-labelledby="t-catalogo">
+        <div class="encabezado-seccion">
+          <h2 id="t-catalogo">Nuestros productos</h2>
+          <p>Elige lo que quieras probar; el envío se calcula según tu ciudad.</p>
+        </div>
+        <div class="herramientas">
+          <div id="filtros" class="chips" role="group" aria-label="Filtrar por categoría"></div>
+          <label class="buscador">
+            <span class="solo-lectores">Buscar productos</span>
+            <input id="buscar" type="search" placeholder="Buscar productos…" autocomplete="off">
+          </label>
+        </div>
+        <div id="catalogo" class="catalogo"></div>
+      </section>
+
+      <section id="checkout" class="checkout no-imprimir" aria-labelledby="t-checkout">
+        <div class="encabezado-seccion">
+          <h2 id="t-checkout">Finaliza tu compra</h2>
+          <p>Tres pasos: tus datos, el envío y el pago.</p>
+        </div>
+
+        <article id="paso-datos" class="paso" aria-labelledby="t-datos">
+          <header class="paso-cab"><span class="paso-num" aria-hidden="true">1</span><h3 id="t-datos">Tus datos</h3></header>
+          <form id="form-cliente" novalidate>
+            <div class="campos-2">
+              <div class="campo">
+                <label for="nombre">Nombre completo</label>
+                <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+              </div>
+              <div class="campo">
+                <label for="correo">Correo electrónico</label>
+                <input id="correo" name="correo" type="email" autocomplete="email" required>
+              </div>
+            </div>
+            <div class="campo">
+              <label for="ciudad">Ciudad de entrega</label>
+              <div class="fila-ubicacion">
+                <select id="ciudad" name="ciudad" required></select>
+                <button type="button" id="btn-ubicar" class="secundario">Usar mi ubicación</button>
+              </div>
+            </div>
+            <p class="privacidad">
+              <strong>Aviso de privacidad.</strong> Coquito Amarillo SAS tratará tu nombre, correo y
+              ubicación únicamente para gestionar tu pedido y el envío (Ley 1581 de 2012). Puedes
+              conocer, actualizar o suprimir tus datos cuando lo solicites. Los datos de tarjeta
+              nunca se almacenan ni se envían.
+            </p>
+            <div class="campo-check">
+              <input id="autorizo" name="autorizo" type="checkbox">
+              <label for="autorizo">Autorizo el tratamiento de mis datos personales</label>
+            </div>
+            <button type="submit" class="primario">Guardar mis datos</button>
+            <p id="cliente-resumen" class="confirmacion" aria-live="polite"></p>
+          </form>
+        </article>
+
+        <article id="paso-envio" class="paso" aria-labelledby="t-envio">
+          <header class="paso-cab"><span class="paso-num" aria-hidden="true">2</span><h3 id="t-envio">Envío y moneda</h3></header>
+          <div class="campos-2">
+            <div>
+              <button type="button" id="btn-cotizar" class="primario">Cotizar envío</button>
+              <div id="resumen-envio" class="resumen-envio"></div>
+            </div>
+            <div class="campo">
+              <label for="moneda">Ver el equivalente en</label>
+              <select id="moneda" name="moneda">
+                <option value="COP">Pesos colombianos (COP)</option>
+                <option value="USD">Dólares (USD)</option>
+                <option value="EUR">Euros (EUR)</option>
+              </select>
+            </div>
+          </div>
+        </article>
+
+        <article id="paso-pago" class="paso" aria-labelledby="t-pago">
+          <header class="paso-cab"><span class="paso-num" aria-hidden="true">3</span><h3 id="t-pago">Pago</h3></header>
+          <form id="form-pago" novalidate>
+            <fieldset>
+              <legend>Medio de pago</legend>
+              <div id="medio-pago" class="medios-grid"></div>
+            </fieldset>
+            <div id="campos-pago" class="campos-2"></div>
+            <div id="pago-resumen" class="pago-resumen"></div>
+            <button type="submit" class="primario grande">Pagar ahora</button>
+          </form>
+        </article>
+      </section>
+
+      <section id="recibo-seccion" class="recibo-seccion" aria-labelledby="t-recibo" hidden>
+        <h2 id="t-recibo" class="no-imprimir">Tu recibo</h2>
+        <div id="recibo"></div>
+      </section>
+
+      <section id="historial-seccion" class="no-imprimir" aria-labelledby="t-historial">
+        <div class="encabezado-seccion">
+          <h2 id="t-historial">Mis compras</h2>
+          <p>Se guardan solo en este navegador.</p>
+        </div>
+        <div id="historial"></div>
+        <button type="button" id="btn-borrar-historial" class="secundario">Borrar historial</button>
+      </section>
+    </div>
+
+    <aside id="pedido" class="resumen no-imprimir" aria-labelledby="t-pedido">
+      <div class="resumen-in">
+        <h2 id="t-pedido">Tu pedido</h2>
+        <div id="carrito"></div>
+        <div id="totales" class="totales"></div>
+        <a id="ir-a-pagar" class="boton primario ancho" href="#checkout">Continuar con la compra</a>
+        <p class="sello">Pago protegido: no guardamos datos de tu tarjeta.</p>
+      </div>
+    </aside>
+  </main>
+
+  <a href="#pedido" class="barra-movil no-imprimir" aria-label="Ver mi pedido">
+    <span id="movil-cantidad">0 productos</span>
+    <strong id="movil-total">$ 0</strong>
+    <span class="ver">Ver pedido</span>
+  </a>
+
+  <footer class="pie no-imprimir">
+    <div class="pie-in">
+      <div>
+        <p class="pie-marca">Coquito Amarillo SAS</p>
+        <p>Sabores de Antioquia, enviados desde Medellín.</p>
+        <p class="pie-nota">Empresa ficticia con fines académicos · FUMC · LPW01. Comisiones y tarifas de envío ilustrativas.</p>
+      </div>
+      <div>
+        <p class="pie-titulo">Datos de terceros</p>
+        <p>
+          Tasas de cambio de <a href="https://www.exchangerate-api.com">ExchangeRate-API</a>.<br>
+          Datos meteorológicos de <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0).
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2d0f47"/><stop offset="0.45" stop-color="#6a2a86"/><stop offset="0.8" stop-color="#e0724a"/><stop offset="1" stop-color="#f6b64a"/>
+    </linearGradient>
+    <radialGradient id="sol" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff1a8"/><stop offset="0.4" stop-color="#f6c83a" stop-opacity="0.95"/><stop offset="1" stop-color="#f2a900" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4a9a"/><stop offset="1" stop-color="#5a2f78"/></linearGradient>
+    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f6a4a"/><stop offset="1" stop-color="#2c5038"/></linearGradient>
+    <linearGradient id="m3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d5a2f"/><stop offset="1" stop-color="#1c3d20"/></linearGradient>
+    <linearGradient id="m4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f4a22"/><stop offset="1" stop-color="#112c14"/></linearGradient>
+  </defs>
+  <rect width="1600" height="640" fill="url(#cielo)"/>
+  <circle cx="1180" cy="400" r="230" fill="url(#sol)"/>
+  <circle cx="1180" cy="400" r="70" fill="#fff3b0" opacity="0.95"/>
+  <g fill="#fff" opacity="0.18">
+    <ellipse cx="300" cy="150" rx="150" ry="16"/><ellipse cx="380" cy="132" rx="90" ry="12"/>
+    <ellipse cx="900" cy="110" rx="170" ry="14"/><ellipse cx="1400" cy="180" rx="140" ry="13"/>
+  </g>
+  <!-- cordilleras -->
+  <path d="M0 430 L130 360 L240 410 L380 320 L520 400 L650 340 L800 420 L930 350 L1080 430 L1220 360 L1360 420 L1500 350 L1600 400 V640 H0 Z" fill="url(#m1)" opacity="0.9"/>
+  <path d="M0 480 Q150 400 300 450 T600 440 T900 470 T1200 430 T1600 470 V640 H0 Z" fill="url(#m2)"/>
+  <path d="M0 520 Q200 450 420 500 T820 490 T1220 510 T1600 480 V640 H0 Z" fill="url(#m3)"/>
+  <!-- hileras de cafetales -->
+  <g stroke="#3f7a3a" stroke-width="3" opacity="0.5" fill="none">
+    <path d="M0 540 Q400 500 800 540 T1600 520"/><path d="M0 560 Q400 520 800 560 T1600 540"/>
+  </g>
+  <path d="M0 580 Q300 540 640 570 T1300 560 T1600 575 V640 H0 Z" fill="url(#m4)"/>
+  <!-- matas de café y banano -->
+  <g fill="#173a1a">
+    <path d="M120 640 Q100 560 70 540 Q110 545 130 580 Q140 550 175 530 Q150 570 150 640 Z"/>
+    <path d="M1420 640 Q1400 570 1370 548 Q1410 552 1430 585 Q1445 556 1480 538 Q1455 575 1455 640 Z"/>
+    <path d="M1250 640 Q1240 600 1215 588 Q1245 592 1258 614 Q1268 596 1292 586 Q1272 612 1272 640 Z"/>
+  </g>
+</svg>

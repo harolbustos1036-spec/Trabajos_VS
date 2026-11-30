@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-labelledby="t d">
+  <title id="t">Caja de coquitos x12</title>
+  <desc id="d">Caja kraft abierta con dulces de coco y una mitad de coco al lado</desc>
+  <defs>
+    <radialGradient id="fondo" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#fffaf0"/><stop offset="0.6" stop-color="#f3e6cc"/><stop offset="1" stop-color="#dcc79c"/>
+    </radialGradient>
+    <linearGradient id="caja" x1="0" x2="1">
+      <stop offset="0" stop-color="#a87740"/><stop offset="0.5" stop-color="#cf9d62"/><stop offset="1" stop-color="#9a6a36"/>
+    </linearGradient>
+    <linearGradient id="cajaInt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7d5226"/><stop offset="1" stop-color="#a87a44"/>
+    </linearGradient>
+    <radialGradient id="coq" cx="38%" cy="32%" r="70%">
+      <stop offset="0" stop-color="#fff4d9"/><stop offset="0.45" stop-color="#e9c68a"/><stop offset="1" stop-color="#a8702f"/>
+    </radialGradient>
+    <radialGradient id="coqBlanco" cx="38%" cy="32%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#f0e4cc"/><stop offset="1" stop-color="#c9b48a"/>
+    </radialGradient>
+    <radialGradient id="cascara" cx="40%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#8d5f3a"/><stop offset="1" stop-color="#3f2410"/>
+    </radialGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
+    <g id="c">
+      <circle r="32" fill="url(#coq)"/>
+      <g fill="#fff6e0" opacity="0.85"><circle cx="-12" cy="-8" r="2.2"/><circle cx="8" cy="-14" r="2"/><circle cx="14" cy="4" r="2.4"/><circle cx="-4" cy="10" r="2"/><circle cx="-16" cy="8" r="1.8"/><circle cx="2" cy="-2" r="1.6"/></g>
+      <g fill="#7a4a1c" opacity="0.5"><circle cx="-6" cy="-16" r="1.6"/><circle cx="10" cy="12" r="1.8"/><circle cx="-14" cy="-1" r="1.4"/><circle cx="18" cy="-6" r="1.4"/></g>
+      <ellipse cx="-11" cy="-14" rx="10" ry="5" fill="#fff" opacity="0.35" transform="rotate(-30 -11 -14)"/>
+    </g>
+    <g id="cb">
+      <circle r="32" fill="url(#coqBlanco)"/>
+      <g fill="#fff" opacity="0.9"><circle cx="-10" cy="-10" r="2.4"/><circle cx="10" cy="-8" r="2"/><circle cx="12" cy="8" r="2.2"/><circle cx="-6" cy="12" r="2"/><circle cx="-16" cy="4" r="1.8"/></g>
+      <g fill="#b9a275" opacity="0.5"><circle cx="-2" cy="-16" r="1.5"/><circle cx="4" cy="2" r="1.6"/><circle cx="-12" cy="-2" r="1.4"/></g>
+      <ellipse cx="-11" cy="-14" rx="10" ry="5" fill="#fff" opacity="0.5" transform="rotate(-30 -11 -14)"/>
+    </g>
+  </defs>
+  <rect width="480" height="480" fill="url(#fondo)"/>
+  <ellipse cx="250" cy="418" rx="170" ry="20" fill="#3b2a12" opacity="0.34" filter="url(#blur)"/>
+
+  <!-- mitad de coco -->
+  <ellipse cx="96" cy="372" rx="70" ry="26" fill="#2a170a" opacity="0.3" filter="url(#blur)"/>
+  <path d="M30 330 Q96 250 162 330 Q150 396 96 398 Q42 396 30 330 Z" fill="url(#cascara)"/>
+  <ellipse cx="96" cy="330" rx="66" ry="30" fill="#4a2c14"/>
+  <ellipse cx="96" cy="330" rx="60" ry="26" fill="#f7f1e2"/>
+  <ellipse cx="96" cy="332" rx="34" ry="13" fill="#e7dcc3"/>
+  <ellipse cx="82" cy="322" rx="22" ry="5" fill="#fff" opacity="0.7"/>
+
+  <!-- caja: interior y frente -->
+  <path d="M150 238 L420 238 L440 292 L130 292 Z" fill="url(#cajaInt)"/>
+  <!-- coquitos fila trasera -->
+  <use href="#c" transform="translate(192 248)"/><use href="#cb" transform="translate(256 244)"/><use href="#c" transform="translate(320 248)"/><use href="#cb" transform="translate(384 250)"/>
+  <!-- fila media -->
+  <use href="#cb" transform="translate(166 282)"/><use href="#c" transform="translate(230 280)"/><use href="#cb" transform="translate(294 282)"/><use href="#c" transform="translate(358 281)"/><use href="#cb" transform="translate(414 286)"/>
+  <!-- frente de la caja -->
+  <path d="M126 292 L444 292 L430 408 L140 408 Z" fill="url(#caja)"/>
+  <path d="M126 292 L444 292 L441 314 L129 314 Z" fill="#7d5226" opacity="0.45"/>
+  <path d="M126 292 L444 292" stroke="#f3d8aa" stroke-width="3" opacity="0.7"/>
+  <g stroke="#fff" opacity="0.1" stroke-width="2"><path d="M150 330 H420"/><path d="M148 348 H422"/><path d="M146 366 H424"/><path d="M144 384 H426"/></g>
+  <!-- etiqueta -->
+  <rect x="190" y="326" width="190" height="66" rx="8" fill="#000" opacity="0.16" transform="translate(3 4)"/>
+  <rect x="190" y="326" width="190" height="66" rx="8" fill="#fbf2dc"/>
+  <rect x="190" y="326" width="190" height="20" rx="8" fill="#4b1d6e"/>
+  <rect x="190" y="338" width="190" height="8" fill="#4b1d6e"/>
+  <text x="285" y="341" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="700" fill="#f2c200" letter-spacing="2.2">COQUITO AMARILLO</text>
+  <text x="285" y="370" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#4a2a10">Coquitos</text>
+  <text x="285" y="385" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#6a4a2a">Dulce de coco · 12 unidades</text>
+
+  <!-- coquitos sueltos adelante -->
+  <use href="#c" transform="translate(98 416) scale(0.62)"/>
+  <use href="#cb" transform="translate(446 430) scale(0.55) rotate(40)"/>
+</svg>

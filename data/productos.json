@@ -1,0 +1,38 @@
+[
+  {
+    "sku": "CAF-500", "nombre": "Café de origen Antioquia 500 g", "precio": 38000, "stock": 40,
+    "categoria": "Café", "etiqueta": "Más vendido",
+    "descripcion": "Tostión media de cultivos de altura, grano entero. Notas a panela, cacao y frutos rojos.",
+    "imagen": "img/productos/CAF-500.svg"
+  },
+  {
+    "sku": "ARE-250", "nombre": "Arequipe artesanal 250 g", "precio": 14500, "stock": 8,
+    "categoria": "Dulces", "etiqueta": "Artesanal",
+    "descripcion": "Dulce de leche cocinado lentamente, cremoso y sin conservantes. Ideal para postres y galletas.",
+    "imagen": "img/productos/ARE-250.svg"
+  },
+  {
+    "sku": "COQ-12", "nombre": "Coquitos x12", "precio": 18000, "stock": 25,
+    "categoria": "Dulces", "etiqueta": "Hecho a mano",
+    "descripcion": "Dulces de coco rallado y panela, en caja de 12 unidades. Los favoritos de la casa.",
+    "imagen": "img/productos/COQ-12.svg"
+  },
+  {
+    "sku": "BOC-24", "nombre": "Bocadillo veleño x24", "precio": 16000, "stock": 50,
+    "categoria": "Dulces", "etiqueta": "",
+    "descripcion": "Bocadillo de guayaba envuelto en hoja de bijao, 24 porciones. Perfecto con queso fresco.",
+    "imagen": "img/productos/BOC-24.svg"
+  },
+  {
+    "sku": "CHO-500", "nombre": "Chocolate de mesa 500 g", "precio": 12500, "stock": 6,
+    "categoria": "Chocolate", "etiqueta": "",
+    "descripcion": "Pastillas de cacao colombiano para batir con molinillo. Se disfruta con canela y queso.",
+    "imagen": "img/productos/CHO-500.svg"
+  },
+  {
+    "sku": "PAN-1K", "nombre": "Panela 1 kg", "precio": 9800, "stock": 60,
+    "categoria": "Endulzantes", "etiqueta": "Natural",
+    "descripcion": "Panela pura de caña, sin refinar. Para aguapanela, postres y bebidas calientes.",
+    "imagen": "img/productos/PAN-1K.svg"
+  }
+]
