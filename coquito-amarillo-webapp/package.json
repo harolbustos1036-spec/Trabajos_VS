@@ -1,0 +1,11 @@
+{
+  "name": "coquito-amarillo-webapp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Prototipo de tienda web de Coquito Amarillo SAS con POO en JavaScript (ES6+)",
+  "scripts": {
+    "test": "node pruebas/pruebas.mjs",
+    "start": "npx serve ."
+  }
+}

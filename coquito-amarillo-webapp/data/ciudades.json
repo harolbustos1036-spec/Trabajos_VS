@@ -1,0 +1,12 @@
+[
+  { "nombre": "Medellín, Colombia", "lat": 6.2442, "lon": -75.5812 },
+  { "nombre": "Bogotá, Colombia", "lat": 4.711, "lon": -74.0721 },
+  { "nombre": "Cali, Colombia", "lat": 3.4516, "lon": -76.532 },
+  { "nombre": "Barranquilla, Colombia", "lat": 10.9685, "lon": -74.7813 },
+  { "nombre": "Cartagena, Colombia", "lat": 10.391, "lon": -75.4794 },
+  { "nombre": "Bucaramanga, Colombia", "lat": 7.1193, "lon": -73.1227 },
+  { "nombre": "Pereira, Colombia", "lat": 4.8133, "lon": -75.6961 },
+  { "nombre": "Miami, Estados Unidos", "lat": 25.7617, "lon": -80.1918 },
+  { "nombre": "Nueva York, Estados Unidos", "lat": 40.7128, "lon": -74.006 },
+  { "nombre": "Madrid, España", "lat": 40.4168, "lon": -3.7038 }
+]
