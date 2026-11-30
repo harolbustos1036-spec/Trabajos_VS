@@ -1,8 +1,0 @@
-[
-  { "sku": "CAF-500", "nombre": "Café de origen Antioquia 500 g", "precio": 38000, "stock": 40, "emoji": "☕", "categoria": "Café" },
-  { "sku": "ARE-250", "nombre": "Arequipe artesanal 250 g", "precio": 14500, "stock": 30, "emoji": "🍯", "categoria": "Dulces" },
-  { "sku": "COQ-12", "nombre": "Coquitos x12", "precio": 18000, "stock": 25, "emoji": "🥥", "categoria": "Dulces" },
-  { "sku": "BOC-24", "nombre": "Bocadillo veleño x24", "precio": 16000, "stock": 50, "emoji": "🍬", "categoria": "Dulces" },
-  { "sku": "CHO-500", "nombre": "Chocolate de mesa 500 g", "precio": 12500, "stock": 35, "emoji": "🍫", "categoria": "Chocolate" },
-  { "sku": "PAN-1K", "nombre": "Panela 1 kg", "precio": 9800, "stock": 60, "emoji": "🟫", "categoria": "Endulzantes" }
-]
